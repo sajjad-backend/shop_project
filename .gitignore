@@ -1,0 +1,58 @@
+# Python
+*.pyc
+*.pyo
+*.pyd
+__pycache__/
+*.sqlite3
+
+# Django
+db.sqlite3
+*.log
+local_settings.py
+.env
+.env.*
+
+# Django static and media files
+/static/
+media/
+
+# Virtual environments
+venv/
+ENV/
+env/
+.venv/
+
+# IDEs and editors
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Gunicorn
+gunicorn.pid
+
+# Migration files 
+# */migrations/*.pyc
+# */migrations/*.pyo
+
+# Pytest and coverage
+htmlcov/
+.coverage
+.pytest_cache/
+
+# Docker
+*.bak
+docker-compose.override.yml
+
+# MySQL/Postgres Dumps
+*.sql
+*.dump
+
+# Node (اگه پروژه فرانت هم اینجا باشه)
+node_modules/
+build/
+dist/
